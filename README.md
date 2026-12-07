@@ -1,6 +1,6 @@
 * 専門用語（キーワード）自動抽出システム（含む言選Web）のWebページ
 
--  [専門用語（キーワード）自動抽出システム](https://maedaak.github.io/gensen/gensenweb/)
+-  [専門用語（キーワード）自動抽出システム](https://maedaak.github.io/gensen/)
 -  [言選Web](https://maedaak.github.io/gensen/gensenweb/)
 
 「専門用語自動抽出システム」は東京大学情報基盤センター図書館電子化部門中川裕志教授および横浜国立大学環境情報研究院森辰則助教授が共同で開発したものです。 
