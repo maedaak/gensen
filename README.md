@@ -1,4 +1,4 @@
-専門用語（キーワード）自動抽出システム（含む言選Web）のWebページ
+専門用語（キーワード）自動抽出システム（含む「言選Web」）のWebページ
 
 -  [専門用語（キーワード）自動抽出システム](https://maedaak.github.io/gensen/)
 -  [専門用語（キーワード）自動抽出サービス「言選Web」](https://maedaak.github.io/gensen/gensenweb/)
